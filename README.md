@@ -4,6 +4,17 @@ ArchiMate-AI is a portfolio prototype that turns a structured workload brief int
 
 > Educational decision-support demo only. All patterns and example data are synthetic. It is not a vendor sizing tool, validated architecture, bill of materials, or production recommendation.
 
+## Review the prototype
+
+```mermaid
+flowchart LR
+    N0["Workload brief"] --> N1["Reference patterns"] --> N2["Sizing rules"] --> N3["Draft design"]
+```
+
+Run the same workload twice, changing only the storage requirement. Compare the two sizing estimates and trace the difference to the rules below. Record which assumptions still need workload measurements.
+
+[Run locally](#quick-start) · [Check the tests](#tests)
+
 ## Features
 - Structured workload intake through a CLI or FastAPI.
 - Semantic retrieval of reference architecture patterns with persistent ChromaDB storage.
