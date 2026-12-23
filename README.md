@@ -30,7 +30,7 @@ Run the same workload twice, changing only the storage requirement. Compare the 
 Python 3.10+:
 
 ```bash
-git clone https://github.com/OnlineAnuragMishra/ArchiMate-AI.git
+git clone https://github.com/WolfeusMishra/ArchiMate-AI.git
 cd ArchiMate-AI
 python -m venv .venv
 # Windows: .venv\\Scripts\\activate
