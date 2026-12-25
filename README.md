@@ -1,5 +1,7 @@
 # ArchiMate-AI — Infrastructure Solution Design Assistant
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 ArchiMate-AI is a portfolio prototype that turns a structured workload brief into a draft infrastructure design. It retrieves relevant synthetic reference patterns with semantic embeddings (Sentence Transformers + ChromaDB), falls back to TF-IDF when semantic retrieval is unavailable, and applies transparent sizing heuristics to produce a starting-point compute, storage, network, and data-protection outline.
 
 > Educational decision-support demo only. All patterns and example data are synthetic. It is not a vendor sizing tool, validated architecture, bill of materials, or production recommendation.
